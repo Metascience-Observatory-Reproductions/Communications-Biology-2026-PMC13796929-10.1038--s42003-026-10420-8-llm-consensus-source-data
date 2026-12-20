@@ -1,0 +1,19 @@
+sheet_row,Noise_Level,Cell_Type_Category,mLLMCelltype_Accuracy,GPTCelltype_Accuracy
+4,0,Major Cell Types,100,100
+5,0,Cell Subtypes,100,100
+6,0,Rare Cell Types,100,100
+7,10,Major Cell Types,97.5,94.5
+8,10,Cell Subtypes,93.5,89
+9,10,Rare Cell Types,90.5,84
+10,20,Major Cell Types,95,89
+11,20,Cell Subtypes,87,78
+12,20,Rare Cell Types,81,68
+13,30,Major Cell Types,92.5,83.5
+14,30,Cell Subtypes,80.5,67
+15,30,Rare Cell Types,71.5,52
+16,40,Major Cell Types,89.68,77.05
+17,40,Cell Subtypes,73.68,55.05
+18,40,Rare Cell Types,61.68,35.05
+19,50,Major Cell Types,86.61,69.82
+20,50,Cell Subtypes,66.61,42.32
+21,50,Rare Cell Types,51.61,17.32

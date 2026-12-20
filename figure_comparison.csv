@@ -1,0 +1,11 @@
+panel,element,plotted,file_values,file_values_with_plotted_point,plotted_without_file_value,tolerance,note,unmatched_file_values
+Fig. 2a,dots,593,600,593,0,±0.02 percentage points,all 600 file values are generator cells,1 LLM 45.00% (3 of 14 runs with this value); 1 LLM 56.35% (1 of 3 runs with this value); 1 LLM 72.00% (1 of 10 runs with this value); 2 LLMs 51.00% (1 of 11 runs with this value); 6 LLMs 73.79% (1 of 1 runs with this value)
+Fig. 2a,mean line (6 vertices),6,6,6,,±0.02 percentage points,vertices vs Mean_Accuracy: largest difference 0.000; vs mean of the 100 runs: largest difference 1.01,
+Fig. 2a,shaded band edges,11,12,11,,±0.01 percentage points,1 edge(s) hidden by dots; measured edges vs CI_Lower/CI_Upper: largest difference 0.001; vs mean ± SD of the 100 runs: smallest difference 0.26,
+Fig. 2b,dots,1195,1200,294,901,±0.02 percentage points,same recipe and seed drawn in the order LLMs-difficulty-sample: 1195 of 1200 values have a plotted dot; 0 dots have none,
+Fig. 2b,mean lines (18 vertices),18,18,0,,±0.02 percentage points,vertices vs group means of the file: largest difference 1.76; vs group means of the reordered draws: largest difference 0.001,
+Fig. 3b,dots,35,35,0,35,±0.002 in x and ±0.0005 in y,x alone: 35 of 35 Consensus_Score values have a dot at that x (±0.002); plotted y minus 0.45(1-x): SD 0.0178 (file: 0.0140),
+Fig. 5c,dots (Consensus_Rounds),47,48,11,36,±0.01 rounds,dot colour (Consensus_Score) not compared,
+Fig. 5c,mean markers,6,6,0,,±0.01 rounds,"markers vs file means: 0% 1.544/1.500, 10% 1.904/1.939, 20% 2.480/2.559, 30% 3.273/3.166, 40% 4.192/4.062, 50% 4.833/4.791; vs means of the plotted dots: largest difference 0.003",
+Fig. 3b,dots vs R set.seed(42),35,35,35,0,±0.002 in x and ±0.0005 in y,"values from replay.R (r_figure_values.csv), not in Supplementary Data 1",
+Fig. 5c,dots vs R set.seed(42),47,48,47,0,±0.01 rounds,"values from replay.R (r_figure_values.csv), not in Supplementary Data 1",

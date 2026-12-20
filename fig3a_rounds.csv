@@ -1,0 +1,5 @@
+sheet_row,Stage,Hallucination_Probability
+4,Initial,0.56
+5,Round 1,0.35
+6,Round 2,0.15
+7,Round 3,0.045

@@ -1,0 +1,50 @@
+sheet_row,Dataset,Total_Entries,mLLMCelltype_Full_Matches,mLLMCelltype_Partial_Matches,mLLMCelltype_Accuracy,GPTCelltype_Full_Matches,GPTCelltype_Partial_Matches,GPTCelltype_Accuracy
+4,Adipose(Azimuth),16,13,2,0.875,12,2,0.8125
+5,BCL(Cancer),31,25,4,0.871,23,2,0.7742
+6,Bladder(TS),14,9,5,0.8214,6,7,0.6786
+7,Blood(TS),16,3,11,0.5312,4,8,0.5
+8,Bone Marrow(Azimuth),40,6,33,0.5625,4,26,0.425
+9,Bone Marrow(TS),13,8,5,0.8077,4,7,0.5769
+10,Breast(GTEx),18,16,2,0.9444,6,12,0.6667
+11,Breast(Literature)(GTEx),18,16,2,0.9444,14,4,0.8889
+12,Colon(Cancer),29,22,6,0.8621,20,9,0.8448
+13,Esophagus(GTEx),59,45,13,0.8729,18,26,0.5254
+14,Eye(TS),26,10,9,0.5577,8,7,0.4423
+15,Fat(TS),11,8,2,0.8182,6,1,0.5909
+16,Fetal Development(Azimuth),77,14,44,0.4675,7,43,0.3701
+17,HCL,63,29,15,0.5794,20,20,0.4762
+18,Heart(Azimuth),13,9,4,0.8462,6,4,0.6154
+19,Heart(GTEx),24,23,1,0.9792,13,6,0.6667
+20,Heart(Literature)(GTEx),24,21,2,0.9167,14,10,0.7917
+21,Kidney(Azimuth),16,5,9,0.5938,4,8,0.5
+22,Large Intestine(TS),15,9,2,0.6667,3,6,0.4
+23,Liver(Azimuth),23,11,12,0.7391,9,9,0.587
+24,Liver(TS),11,7,4,0.8182,3,6,0.5455
+25,Lung(Azimuth),10,3,7,0.65,3,4,0.5
+26,Lung(Cancer),39,32,3,0.859,27,12,0.8462
+27,Lung(GTEx),23,17,5,0.8478,6,12,0.5217
+28,Lung(Literature)(GTEx),23,18,5,0.8913,16,2,0.7391
+29,Lung(TS),35,13,22,0.6857,9,18,0.5143
+30,Lymph Node(TS),21,7,11,0.5952,5,13,0.5476
+31,MCA,67,19,40,0.5821,25,20,0.5224
+32,Mammary(TS),13,12,1,0.9615,6,5,0.6538
+33,Muscle(TS),18,4,13,0.5833,5,8,0.5
+34,Pancreas(Azimuth),13,6,6,0.6923,4,6,0.5385
+35,Pancreas(TS),13,10,3,0.8846,6,7,0.7308
+36,Prostate(GTEx),25,19,5,0.86,6,12,0.48
+37,Prostate(Literature)(GTEx),25,20,3,0.86,17,8,0.84
+38,Prostate(TS),12,6,4,0.6667,3,6,0.5
+39,Salivary Gland(TS),22,9,11,0.6591,6,9,0.4773
+40,Skeletal Muscle(GTEx),25,21,4,0.92,12,10,0.68
+41,Skeletal Muscle(Literature)(GTEx),25,23,2,0.96,17,8,0.84
+42,Skin(GTEx),26,19,3,0.7885,13,10,0.6923
+43,Skin(Literature)(GTEx),23,19,1,0.8478,14,4,0.6957
+44,Small Intestine(TS),15,6,6,0.6,2,7,0.3667
+45,Spleen(TS),21,9,7,0.5952,5,12,0.5238
+46,Thymus(TS),20,14,6,0.85,5,13,0.575
+47,Tongue(TS),10,4,6,0.7,4,4,0.6
+48,Tonsil(Azimuth),42,15,24,0.6429,4,30,0.4524
+49,Trachea(TS),17,12,4,0.8235,8,5,0.6176
+50,Uterus(TS),12,10,2,0.9167,7,3,0.7083
+51,Vasculature(TS),13,12,1,0.9615,12,1,0.9615
+52,esophagus(Literature (GTEx)),59,47,8,0.8644,40,17,0.822
