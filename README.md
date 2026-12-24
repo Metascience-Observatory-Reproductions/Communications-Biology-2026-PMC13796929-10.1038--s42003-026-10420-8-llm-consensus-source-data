@@ -3,7 +3,7 @@
 **Summary**
 
 - 1,931 cells in four sheets of Supplementary Data 1 (source data for Figs. 2–5) equal NumPy normal draws: Fig. 2a runs, Fig. 3b and Fig. 5c from seed 42, Fig. 2b from seed 123. Another 137 cells equal closed-form formulas.
-- Each block is normal noise around a smooth curve; Fig. 2a uses the sheet's own Mean_Accuracy with SD (CI_Upper − CI_Lower)/1.35, clipped 0.05 outside the CI.
+- Each block is normal noise around a smooth curve (Figs. 2b, 3b) or around one mean per group (Figs. 2a, 5c); Fig. 2a uses the sheet's own Mean_Accuracy with SD (CI_Upper − CI_Lower)/1.35, clipped 0.05 outside the CI.
 - The paper presents the values as "100 independent runs", single cell clusters and "50 independent trials", and does not say they were simulated.
 - The published Fig. 2a plots the file's values. Figs. 2b, 3b and 5c plot other draws of the same recipes (another loop order; R `set.seed(42)`).
 
